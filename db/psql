@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+cd "$(dirname "$0")"
+exec docker compose exec \
+  $([ -t 0 ] || echo --no-TTY) \
+  db \
+  psql \
+  --username=postgres \
+  --set=ON_ERROR_STOP=1 \
+  "$@"
