@@ -10,8 +10,7 @@ PostgreSQL をゼロから学び、Senior ソフトウェアエンジニアの�
 ├── db/                      DB の設定
 └── NN-レベル/NN-分野/NN-概念/
     ├── 01-explanation/
-    │   ├── explanation.md
-    │   └── sample.sql       例のデータ
+    │   └── explanation.md
     ├── 02-exercise/
     │   ├── problem.md
     │   ├── setup.sql
@@ -30,6 +29,7 @@ PostgreSQL をゼロから学び、Senior ソフトウェアエンジニアの�
 
 ### 説明
 - `templates/explanation.md` の型で書く。
+- コードを実行して確かめなくても、文章だけで分かるように書く。
 
 ### 演習
 - 問題は `templates/exercise-problem.md` の型で書く。
@@ -45,6 +45,7 @@ PostgreSQL をゼロから学び、Senior ソフトウェアエンジニアの�
 - 問題は `templates/quiz.md` の型で書く。
 - 判定は `templates/quiz-judgment.md` の型で書く。
 - 演習の場面を使って「なぜ」を問う記述式。
+- 問うのは概念。演習のコードの実行結果や、具体的なデータには触れない。
 - 1問には1つのことだけを問う。
 - 不十分なら、判定で要点を補い、次の回の `quiz-N.md` を作る。
 
